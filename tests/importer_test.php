@@ -16,6 +16,7 @@
 
 namespace booktool_markdown;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\booktool_markdown\importer::class)]
 /**
  * Tests for importing Markdown into a book.
  *

@@ -16,6 +16,7 @@
 
 namespace booktool_markdown;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\booktool_markdown\splitter::class)]
 /**
  * Tests for splitting Markdown into chapters.
  *
